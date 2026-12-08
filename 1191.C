@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1191
 Data        : 06/12/2026
 Objetivo    : Descobrir o percurso pós-ordem de uma árvore a partir dos percursos pré-ordem e em ordem.
 Dificuldade : Separar as subárvores esquerda e direita dentro dos dois percursos usando recursão.
-Uso de IA   : Usei para desenvolver o código e entender como dividir os percursos recursivamente.
+Uso de IA   : Não usei.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
