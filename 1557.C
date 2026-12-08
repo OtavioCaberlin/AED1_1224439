@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1557
 Data        : 06/12/2026
 Objetivo    : Montar e mostrar uma matriz quadrada de potências de 2.
 Dificuldade : Alocar a matriz dinamicamente e alinhar os números pelo tamanho do maior valor.
-Uso de IA   : Usei para desenvolver o código e entender a alocação dinâmica de matrizes.
+Uso de IA   : Não usei.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
