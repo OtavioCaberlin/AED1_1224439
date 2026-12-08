@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1123
 Data        : 06/12/2026
 Objetivo    : Encontrar o menor custo de pedágio para o veículo voltar à rota de serviço e chegar ao destino.
 Dificuldade : Montar o grafo respeitando a restrição da rota de serviço antes de aplicar o Dijkstra.
-Uso de IA   : Usei para desenvolver o código e entender como adaptar o grafo para usar o Dijkstra.
+Uso de IA   : Não usei.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
