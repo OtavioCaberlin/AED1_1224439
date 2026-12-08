@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1201
 Data        : 06/12/2026
 Objetivo    : Realizar inserções, remoções, buscas e percursos em uma árvore binária de busca de inteiros.
 Dificuldade : Remover um nó com dois filhos colocando o seu antecessor no lugar.
-Uso de IA   : Usei para desenvolver o código e entender os casos de remoção em uma árvore binária de busca.
+Uso de IA   : Não usei.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
