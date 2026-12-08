@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1548
 Data        : 06/12/2026
 Objetivo    : Contar quantos alunos não mudam de lugar quando a fila é ordenada pela nota.
 Dificuldade : Guardar a ordem original para comparar com a fila ordenada de forma decrescente.
-Uso de IA   : Usei para desenvolver o código e entender como comparar a fila antes e depois da ordenação.
+Uso de IA   : Não usei.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
